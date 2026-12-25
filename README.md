@@ -8,7 +8,7 @@ Bell's OBD is a car scanner app that checks a used car before you buy it and exp
 
 - **Windows 10 and 11:** get it from the Microsoft Store, in the United States only. Start here: https://bellsobd.com/download.html#dl-windows
 - **Android 7 or newer:** download the beta and see what to tap: https://bellsobd.com/download.html#dl-android
-- **iPhone:** a private beta. Email me to join: https://bellsobd.com/iphone.html
+- **iPhone:** coming to TestFlight, Apple's app for test versions. No date yet: https://bellsobd.com/iphone.html
 
 No adapter yet? Try the demo in your browser: https://bellsobd.com/demo.html
 
